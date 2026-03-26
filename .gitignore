@@ -1,0 +1,25 @@
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+.expo/
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Android
+Mobile_App/android/app/build
+Mobile_App/android/.gradle
+Mobile_App/android/local.properties
+
+# iOS
+Mobile_App/ios/Pods/
+Mobile_App/ios/build/
+
+# Secrets
+backend/firebase_service_account.json
